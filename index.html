@@ -51,6 +51,16 @@
 <div id="boot">Loading ZigZag Studio…</div>
 <pre id="fatal" hidden></pre>
 <script type="module">
+  // Stop the browser's own undo/redo on Ctrl/Cmd+Z (and Ctrl+Y): the
+  // studio handles those shortcuts once the key reaches the canvas.
+  window.addEventListener("keydown", (e) => {
+    if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
+    const key = (e.key || "").toLowerCase();
+    if (key !== "z" && key !== "y") return;
+    const t = e.target;
+    if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
+    e.preventDefault();
+  }, true);
   const boot = document.getElementById("boot");
   const fatal = document.getElementById("fatal");
   let failed = false;
