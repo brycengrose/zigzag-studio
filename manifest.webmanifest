@@ -1,7 +1,7 @@
 {
-  "name": "ZigZag Studio",
-  "short_name": "ZigZag",
-  "description": "Visual embroidery editor: draw, letter, plan and export stitch files.",
+  "name": "Poo-Stitch",
+  "short_name": "Poo-Stitch",
+  "description": "Poo-Stitch: web-based embroidery editor for mobile devices, tablets and desktop. Draw, letter, plan and export stitch files. Built on ZigZag.",
   "id": "./",
   "start_url": "./",
   "scope": "./",

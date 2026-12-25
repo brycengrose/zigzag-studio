@@ -1,5 +1,5 @@
 // Offline cache for the web studio. Bump CACHE when the app is deployed.
-const CACHE = "zigzag-web-202612251045";
+const CACHE = "poo-stitch-web-202612251101";
 const SHELL = [
   "./",
   "./index.html",
@@ -27,7 +27,7 @@ self.addEventListener("activate", (event) => {
       .then((keys) =>
         Promise.all(
           keys
-            .filter((k) => k.startsWith("zigzag-web-") && k !== CACHE)
+            .filter((k) => (k.startsWith("poo-stitch-web-") || k.startsWith("zigzag-web-") || k.startsWith("pool-stitches-")) && k !== CACHE)
             .map((k) => caches.delete(k)),
         ),
       )

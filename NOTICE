@@ -1,3 +1,9 @@
+Poo-Stitch
+Web-based embroidery editor for mobile devices, tablets and desktop, built on ZigZag.
+ZigZag: https://github.com/simpsoka/zigzag
+Poo-Stitch is a web-based version of ZigZag, made to work on mobile devices too.
+Licensed under the Apache License, Version 2.0.
+
 zigzag
 Licensed under the Apache License, Version 2.0.
 
