@@ -1,5 +1,5 @@
 // Offline cache for the web studio. Bump CACHE when the app is deployed.
-const CACHE = "poo-stitch-web-202612301307";
+const CACHE = "poo-stitch-web-202612301324";
 const SHELL = [
   "./",
   "./index.html",
