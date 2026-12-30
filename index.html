@@ -80,8 +80,10 @@
     logError(...args);
   };
   try {
-    const { default: init, start } = await import("./pkg/zigzag_studio.js");
+    const { default: init, start, zigzag_preload_session } = await import("./pkg/zigzag_studio.js");
     await init();
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+    await zigzag_preload_session().catch(() => {});
     start(document.getElementById("zigzag_canvas"));
     // Give the first frames a chance before uncovering the canvas.
     await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => requestAnimationFrame(r))));

@@ -6,18 +6,24 @@
  */
 export function start(canvas: HTMLCanvasElement): void;
 
+/**
+ * Read everything saved in the browser's storage before the studio starts.
+ */
+export function zigzag_preload_session(): Promise<any>;
+
 export type InitInput = RequestInfo | URL | Response | BufferSource | WebAssembly.Module;
 
 export interface InitOutput {
     readonly memory: WebAssembly.Memory;
     readonly hypot: (a: number, b: number) => number;
     readonly start: (a: any) => void;
+    readonly zigzag_preload_session: () => any;
     readonly main: (a: number, b: number) => number;
     readonly wasm_bindgen_45717fb1075a396c___convert__closures_____invoke___js_sys_5c7fc5f0749a6522___Function_fn_wasm_bindgen_45717fb1075a396c___JsValue_____wasm_bindgen_45717fb1075a396c___sys__Undefined___js_sys_5c7fc5f0749a6522___Function_fn_wasm_bindgen_45717fb1075a396c___JsValue_____wasm_bindgen_45717fb1075a396c___sys__Undefined_______true_: (a: number, b: number, c: any, d: any) => void;
     readonly wasm_bindgen_45717fb1075a396c___convert__closures_____invoke___wasm_bindgen_45717fb1075a396c___JsValue__core_6a51abefd5362b2___result__Result_____wasm_bindgen_45717fb1075a396c___JsError___true_: (a: number, b: number, c: any) => [number, number];
     readonly wasm_bindgen_45717fb1075a396c___convert__closures_____invoke___core_6a51abefd5362b2___result__Result_____wasm_bindgen_45717fb1075a396c___JsValue___true_: (a: number, b: number) => [number, number];
     readonly wasm_bindgen_45717fb1075a396c___convert__closures_____invoke___js_sys_5c7fc5f0749a6522___Array______true_: (a: number, b: number, c: any) => void;
-    readonly wasm_bindgen_45717fb1075a396c___convert__closures_____invoke___js_sys_5c7fc5f0749a6522___Array______true__4: (a: number, b: number, c: any) => void;
+    readonly wasm_bindgen_45717fb1075a396c___convert__closures_____invoke___js_sys_5c7fc5f0749a6522___Array______true__5: (a: number, b: number, c: any) => void;
     readonly wasm_bindgen_45717fb1075a396c___convert__closures_____invoke_______true_: (a: number, b: number) => void;
     readonly __wbindgen_malloc_command_export: (a: number, b: number) => number;
     readonly __wbindgen_realloc_command_export: (a: number, b: number, c: number, d: number) => number;
